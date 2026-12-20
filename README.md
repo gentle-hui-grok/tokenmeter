@@ -20,17 +20,22 @@ TOTAL                                                                $31.23
 
 ## Features
 
-- **Claude Code + Codex** local log parsing (Cursor / Copilot on roadmap)
+- **Claude Code + Codex + Cursor** local log parsing (Cursor via `state.vscdb` bubble token counts)
 - Per-tool, per-model token totals with estimated USD cost
 - `--json` for scripting, dashboards and CI budget checks
 - Zero config, zero API keys, zero telemetry
 
+```bash
+tokenmeter --daily            # daily breakdown
+tokenmeter --html report.html # shareable HTML dashboard
+tokenmeter --budget 50        # exit 2 if over budget (CI gate)
+tokenmeter --days 7 --json
+```
+
 ## Roadmap
 
-- [ ] Cursor & Copilot usage
-- [ ] Daily / weekly breakdown and burn-rate projection
-- [ ] Budget alerts ("you'll hit your weekly limit on Thursday")
-- [ ] HTML dashboard (`tokenmeter --html`)
+- [ ] Copilot usage
+- [ ] Burn-rate projection ("you'll hit your weekly limit on Thursday")
 - [ ] Team mode: aggregate across machines
 
 ## License
