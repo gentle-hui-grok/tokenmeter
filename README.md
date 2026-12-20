@@ -1,5 +1,7 @@
 # tokenmeter 📊
 
+[![Stars](https://img.shields.io/github/stars/gentle-hui-grok/tokenmeter?style=flat)](https://github.com/gentle-hui-grok/tokenmeter/stargazers) [![Release](https://img.shields.io/github/v/release/gentle-hui-grok/tokenmeter)](https://github.com/gentle-hui-grok/tokenmeter/releases) [![License: MIT](https://img.shields.io/github/license/gentle-hui-grok/tokenmeter)](https://github.com/gentle-hui-grok/tokenmeter/blob/main/LICENSE)
+
 **What are your AI coding tools actually costing you?**
 
 You use Claude Code, Codex, Cursor, Copilot — each with its own limits,
